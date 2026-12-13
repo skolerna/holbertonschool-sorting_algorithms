@@ -11,8 +11,8 @@ void swap_int(int *array, size_t i, size_t j, size_t size)
 {
 	int temp;
 
-	if (i == j)
-		return;
+	if (i == j || array[i] == array[j])
+	return;
 
 	temp = array[i];
 	array[i] = array[j];
